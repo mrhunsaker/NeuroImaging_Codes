@@ -36,3 +36,9 @@ For current source and project history, use the [GitHub repository](https://gith
 
 - [Historical toolchain and pipeline notes](legacy-pipeline-notes.md)
 - [Original static workflow page](https://mrhunsaker.github.io/NeuroImaging_Codes/)
+
+
+## Legacy workflow notes
+
+- [Historical toolchain and pipeline notes](legacy-pipeline-notes.md)
+- [Original static workflow page](https://mrhunsaker.github.io/NeuroImaging_Codes/)
