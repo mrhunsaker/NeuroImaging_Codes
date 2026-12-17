@@ -1,0 +1,5 @@
+site_name: NeuroImaging_Codes
+site_url: https://mrhunsaker.github.io/NeuroImaging_Codes/
+repo_url: https://github.com/mrhunsaker/NeuroImaging_Codes
+theme:
+  name: catppuccin
