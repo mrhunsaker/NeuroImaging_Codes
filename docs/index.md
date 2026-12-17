@@ -31,3 +31,8 @@ Neuroimaging workflows can transform or resample data in ways that affect spatia
 The collection is explicitly evolving. A missing step or incomplete pipeline should be treated as unfinished rather than inferred from the name of a script. When reporting a problem, include the script path, operating system, tool versions, exact command, relevant input characteristics, and error output.
 
 For current source and project history, use the [GitHub repository](https://github.com/mrhunsaker/NeuroImaging_Codes).
+
+## Legacy workflow notes
+
+- [Historical toolchain and pipeline notes](legacy-pipeline-notes.md)
+- [Original static workflow page](https://mrhunsaker.github.io/NeuroImaging_Codes/)
